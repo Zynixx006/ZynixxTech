@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Savate:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  box-sizing: border-box;
+  list-style-type: none;
+  text-decoration: none;
+  border: none;
+  outline: none;
+  margin: 0;
+  padding: 0;
+
+}
+
+main {
+  padding: 5rem 3%;
+}
+
+:root {
+  --main-color: #258c9c;
+}
+
+::selection {
+  background-color: #258c9c;
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--main-color);
+}
+
+::-webkit-scrollbar-track {
+  background-color: #258c9c;
+}
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+
+/*---------------Header----------------*/
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  align-items: center;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000000;
+  background: #258c9c;
+  background: linear-gradient(90deg, rgba(37, 140, 156, 1) 0%, rgba(9, 61, 121, 1) 100%, rgba(13, 186, 172, 1) 53%);
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+}
+
+.logo__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.menu__list {
+  display: flex;
+  gap: 1rem;
+}
+
+
+.menu__link {
+  text-transform: capitalize;
+  font-size: 1.2rem;
+  color: #000;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: 0.3s;
+  background-color: var(--main-color);
+  color: #fff;
+}
+
+.menu__link:hover {
+  cursor: pointer;
+  background-color: #fff;
+  color: var(--main-color);
+}
+
+.icon__item {
+  width: 3rem;
+  height: 3rem;
+  text-align: center;
+  line-height: 3rem;
+  border-radius: 50%;
+  background: var(--main-color);
+  transition: 0.3s;
+}
+
+.icon__item:hover {
+  background: #fff;
+  transform: rotate(360deg);
+
+}
+
+.icon__link {
+  color: #fff;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.icon__item:hover .icon__link {
+  color: var(--main-color);
+}
+
+/* ------------------Main---------------- */
+
+.index__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+
+}
+
+.index__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.index__text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
